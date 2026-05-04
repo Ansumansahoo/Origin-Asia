@@ -1089,7 +1089,7 @@ function renderPLP(app, params){
   </div>
   <section class="plp-body">
     <div class="wrap">
-      <div class="plp-layout" id="plpLayout">
+      <div class="plp-layout is-collapsed" id="plpLayout">
         <aside class="plp-side" id="plpSide">
           <div class="fgroup">
             <h4>Type <span class="fclear" data-clear="cat">Clear</span></h4>
@@ -1183,14 +1183,7 @@ function renderPLP(app, params){
   const ft = document.getElementById("filtersToggle");
   const side = document.getElementById("plpSide");
   const layout = document.getElementById("plpLayout");
-  ft && ft.addEventListener("click", () => {
-    const desktop = window.matchMedia("(min-width: 1024px)").matches;
-    if (desktop) {
-      layout.classList.toggle("is-collapsed");
-    } else {
-      side.classList.toggle("is-open");
-    }
-  });
+  // Filters toggle disabled – panel stays collapsed by default
   paint();
 }
 
